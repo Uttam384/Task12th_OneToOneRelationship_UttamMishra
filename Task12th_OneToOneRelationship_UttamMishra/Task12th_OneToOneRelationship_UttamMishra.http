@@ -1,0 +1,6 @@
+@Task12th_OneToOneRelationship_UttamMishra_HostAddress = http://localhost:5093
+
+GET {{Task12th_OneToOneRelationship_UttamMishra_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
